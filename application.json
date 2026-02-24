@@ -22,6 +22,10 @@
       "isDefault": true
     }
   ],
+  "staticUrlSettings": {
+    "enabled": true,
+    "uniqueSlug": "uib-users-1-3-0"
+  },
   "unpublishedApplicationDetail": {
     "appPositioning": {
       "type": "FIXED"
